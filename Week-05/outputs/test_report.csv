@@ -1,0 +1,7 @@
+case_id,input,expected_behavior,actual_behavior,result
+CL-01,30 generated points; scaled; KMeans(k=2),"30 labels, all assigned to one of two clusters","30 labels; unique=[0, 1]",PASS
+CL-02,"30 generated points; DBSCAN(eps=0.45, min_samples=3)",30 labels; noise count is explicitly measurable,30 labels; noise=2,PASS
+CL-03,PCA(n_components=2) on 30 scaled points,"Coordinate shape is (30, 2); two explained-variance ratios sum approximately to 1","shape=(30, 2); ratio_sum=1.00000000",PASS
+CL-04,"Boundary case: DBSCAN(eps=0.01, min_samples=3) on same scaled points",Very small neighborhoods should mark every point as noise for this separated sample,noise=30/30,PASS
+CL-05,Controlled variation: DBSCAN eps 0.45 -> 0.15; min_samples remains 3,Changing eps is reflected in recorded labels/noise counts; labels need not be numerically comparable,noise changed from 2 to 4,PASS
+CL-06,KMeans and hierarchical cluster summaries in original units,Each method's non-noise cluster counts sum to 30,KMeans total=30; hierarchical total=30,PASS

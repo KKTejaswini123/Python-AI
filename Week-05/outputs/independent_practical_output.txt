@@ -1,0 +1,19 @@
+IRIS TREE/FOREST HOLDOUT
+{'model': 'decision_tree', 'accuracy': 0.9211, 'macro_f1': 0.923, 'test_samples': 38}
+{'model': 'random_forest', 'accuracy': 0.9211, 'macro_f1': 0.923, 'test_samples': 38}
+WINE 5-FOLD MACRO-F1
+{'model': 'decision_tree', 'mean_macro_f1': 0.8845, 'std_macro_f1': 0.0373, 'fold_scores': '0.8928;0.8581;0.8903;0.8357;0.9458', 'elapsed_seconds': 0.0192}
+{'model': 'random_forest', 'mean_macro_f1': 0.9731, 'std_macro_f1': 0.0285, 'fold_scores': '0.9718;1.0000;0.9718;0.9220;1.0000', 'elapsed_seconds': 0.257}
+{'model': 'adaboost', 'mean_macro_f1': 0.9335, 'std_macro_f1': 0.0362, 'fold_scores': '0.9718;0.9429;0.8906;0.8914;0.9710', 'elapsed_seconds': 0.2486}
+{'model': 'gradient_boosting', 'mean_macro_f1': 0.9231, 'std_macro_f1': 0.0258, 'fold_scores': '0.9185;0.8897;0.9177;0.9201;0.9696', 'elapsed_seconds': 0.5143}
+SHOPPING CLUSTERING: 30 SYNTHETIC POINTS; SEED=42; FEATURES SCALED
+kmeans counts {0: 14, 1: 16}
+kmeans original-unit summaries {'0': {'count': 14, 'mean_visits': 2.075, 'mean_spending': 103.082}, '1': {'count': 16, 'mean_visits': 8.289, 'mean_spending': 282.706}}
+hierarchical counts {0: 16, 1: 14}
+hierarchical original-unit summaries {'0': {'count': 16, 'mean_visits': 8.289, 'mean_spending': 282.706}, '1': {'count': 14, 'mean_visits': 2.075, 'mean_spending': 103.082}}
+dbscan_eps_0_45 counts {-1: 2, 0: 14, 1: 14}
+dbscan_eps_0_45 original-unit summaries {'noise': {'count': 2, 'mean_visits': 9.9, 'mean_spending': 120.0}, '0': {'count': 14, 'mean_visits': 2.075, 'mean_spending': 103.082}, '1': {'count': 14, 'mean_visits': 8.059, 'mean_spending': 305.95}}
+PCA shape (30, 2) variance ratios [0.81709 0.18291]
+DBSCAN eps variation: noise 2 -> 4
+TEST REPORT [('CL-01', 'PASS'), ('CL-02', 'PASS'), ('CL-03', 'PASS'), ('CL-04', 'PASS'), ('CL-05', 'PASS'), ('CL-06', 'PASS')]
+Evidence saved under: /mnt/data/week-05

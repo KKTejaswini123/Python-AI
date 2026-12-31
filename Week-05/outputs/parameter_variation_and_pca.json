@@ -1,0 +1,31 @@
+{
+  "baseline": {
+    "eps": 0.45,
+    "min_samples": 3,
+    "cluster_counts_including_noise": {
+      "-1": 2,
+      "0": 14,
+      "1": 14
+    },
+    "noise_points": 2
+  },
+  "changed": {
+    "eps": 0.15,
+    "min_samples": 3,
+    "cluster_counts_including_noise": {
+      "-1": 4,
+      "0": 13,
+      "1": 13
+    },
+    "noise_points": 4
+  },
+  "pca_explained_variance_ratio": [
+    0.817094005353447,
+    0.182905994646553
+  ],
+  "pca_shape": [
+    30,
+    2
+  ],
+  "seed": 42
+}

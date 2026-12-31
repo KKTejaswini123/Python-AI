@@ -1,0 +1,8 @@
+method,cluster_id,count,mean_visits,mean_spending
+kmeans,0,14,2.075,103.082
+kmeans,1,16,8.289,282.706
+hierarchical,0,16,8.289,282.706
+hierarchical,1,14,2.075,103.082
+dbscan_eps_0_45,noise,2,9.9,120.0
+dbscan_eps_0_45,0,14,2.075,103.082
+dbscan_eps_0_45,1,14,8.059,305.95
